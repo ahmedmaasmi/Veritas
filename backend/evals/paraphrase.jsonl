@@ -1,0 +1,8 @@
+{"id": "para-01", "category": "answerable", "question": "What happens if my training expires?", "expected_docs": ["staff-data-protection-training"], "expected_keywords": ["suspended"]}
+{"id": "para-02", "category": "answerable", "question": "Do I need a second signature for morphine?", "expected_docs": ["medication-handling"], "expected_keywords": ["two staff"]}
+{"id": "para-03", "category": "answerable", "question": "How long do we hold onto phone call audio?", "expected_docs": ["data-retention-policy"], "expected_keywords": ["12 months"]}
+{"id": "para-04", "category": "answerable", "question": "Who handles AI mistakes?", "expected_docs": ["ai-usage-policy"], "expected_keywords": ["information governance"]}
+{"id": "para-05", "category": "answerable", "question": "Can I copy files to a memory stick?", "expected_docs": ["remote-working-security"], "expected_keywords": ["blocked"]}
+{"id": "para-06", "category": "answerable", "question": "What is the deadline to tell a patient about a serious error?", "expected_docs": ["incident-reporting"], "expected_keywords": ["10 working days"]}
+{"id": "para-07", "category": "answerable", "question": "Is there a charge for getting a copy of my health records?", "expected_docs": ["patient-records-access"], "expected_keywords": ["free"]}
+{"id": "para-08", "category": "answerable", "question": "Can I use ChatGPT with customer names?", "expected_docs": ["ai-usage-policy"], "expected_keywords": ["must not"]}

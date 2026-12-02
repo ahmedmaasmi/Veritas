@@ -1,0 +1,4 @@
+# USE_LANGGRAPH=1
+langgraph==1.2.25
+# EMBEDDER=sentence-transformers (downloads a model on first use)
+sentence-transformers

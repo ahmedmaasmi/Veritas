@@ -1,0 +1,10 @@
+# Runtime
+fastapi==0.165.0
+uvicorn==0.55.0
+pydantic==2.14.4
+pydantic-settings==2.16.3
+numpy==2.5.5
+scikit-learn==1.9.1
+# Real models (LLM_PROVIDER=anthropic or openrouter)
+anthropic==2.16.0
+requests==2.34.2
